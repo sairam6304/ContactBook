@@ -1,4 +1,4 @@
-# Address Book REST API
+# Contact Book REST API
 
 A simple Spring Boot REST API for managing a basic address book.  
 Supports CRUD operations, search, validation, and exception handling with an in-memory H2 database.
